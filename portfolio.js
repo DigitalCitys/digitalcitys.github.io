@@ -21,6 +21,12 @@ function buildStartOfSite()
                 <li><a href="blender.html"><button><img src="images/blender.webp" alt="blender" style="width: 24px; height: auto;"> Blender</button></a></li>
             </ul>
         </nav>
+        <nav>
+            <ul>
+                <li class="socialLi"><a href="https://www.linkedin.com/in/giuliaspier2003/"><button style="font-size: 1.25em; margin-top: 0.5em;"><img src="images/linkedin.webp" alt="linkedin" style="width: 18px; height: auto;">LinkedIn</button></a></li>
+                <li class="socialLi"><a href="https://github.com/DigitalCitys"><button style="font-size: 1.25em; margin-top: 0.5em;"><img src="images/github.svg" alt="github" style="width: 18px; height: auto;">GitHub</button></a></li>
+            </ul>
+        </nav>
     `
     document.body.appendChild(section);
 }
