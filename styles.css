@@ -105,6 +105,17 @@ nav>ul>li>a>button:hover
     justify-content: center;
 }
 
+.flex
+{
+    display: flex;
+    /* flex-direction: column; */
+}
+
+.flex>p
+{
+    margin-left: 2em;
+}
+
 @keyframes gradient {
 	0% {
 		background-position: 0% 50%;
