@@ -22,31 +22,6 @@ h1
     text-align: center;
 }
 
-/* Displays: Grid */
-
-.grid
-{
-    display:grid;
-    grid-template-columns: auto auto auto;
-}
-
-.grid>li
-{
-    list-style: none;
-
-    background-color: rgba(255, 255, 255, 0.71);
-    width: 8em;
-    height: 8em;
-    margin: 2%;
-    padding: 2%;
-    border-radius: 2em;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
 /* Nav */
 
 nav>ul
@@ -112,13 +87,31 @@ nav>ul>li>a>button:hover
     padding: 0.5em;
 }
 
-/* Embeds such as docs */
+/* Displays: Grid */
 
-#embedContainer
+.grid
 {
-    display: flex;
-    justify-content: center;
+    display:grid;
+    grid-template-columns: auto auto auto;
 }
+
+.grid>li
+{
+    list-style: none;
+
+    background-color: rgba(255, 255, 255, 0.71);
+    width: 8em;
+    height: 8em;
+    margin: 2%;
+    padding: 2%;
+    border-radius: 2em;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 
 /* Displays: Flex */
 
@@ -131,6 +124,14 @@ nav>ul>li>a>button:hover
 .flex>p
 {
     margin-left: 2em;
+}
+
+/* Embeds such as docs */
+
+#embedContainer
+{
+    display: flex;
+    justify-content: center;
 }
 
 /* Animations */
