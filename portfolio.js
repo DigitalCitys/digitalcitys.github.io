@@ -48,6 +48,15 @@ function addProjectImage(projectTitle, imgPath)
     );
 }
 
+function addGithubLink(projectTitle, link)
+{
+    document.getElementById(projectTitle).insertAdjacentHTML
+    ('beforeend',
+        `
+        <br><a href='${link}'><button class='bodyContentsButton'><img src="images/github-white-icon.svg" alt="github" style="width: 1em; height: auto; margin-right: 0.25em;">View the code in GitHub!</button></a><br><br>`
+    );
+}
+
 function addProjectVideo(projectTitle, videoPath, width)
 {
     document.getElementById(projectTitle).insertAdjacentHTML('beforeend', 
