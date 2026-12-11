@@ -1,5 +1,7 @@
 /*Source of code for dynamic background: https://codepen.io/P1N2O/pen/pyBNzX*/
 
+/* Core */
+
 body {
     /* background-color: gainsboro; */
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -19,6 +21,8 @@ h1
 {
     text-align: center;
 }
+
+/* Displays: Grid */
 
 .grid
 {
@@ -43,6 +47,8 @@ h1
     align-items: center;
 }
 
+/* Nav */
+
 nav>ul
 {
     display:flex;
@@ -55,6 +61,8 @@ nav>ul>li
     margin-left: 1em;
     margin-right: 1em;
 }
+
+/* Nav: Buttons */
 
 nav>ul>li>a>button
 {
@@ -74,6 +82,8 @@ nav>ul>li>a>button:hover
 {
     transform:scale(102%);
 }
+
+/* The body contents on each page */
 
 #bodyContents
 {
@@ -102,11 +112,15 @@ nav>ul>li>a>button:hover
     padding: 0.5em;
 }
 
+/* Embeds such as docs */
+
 #embedContainer
 {
     display: flex;
     justify-content: center;
 }
+
+/* Displays: Flex */
 
 .flex
 {
@@ -118,6 +132,8 @@ nav>ul>li>a>button:hover
 {
     margin-left: 2em;
 }
+
+/* Animations */
 
 @keyframes gradient {
 	0% {

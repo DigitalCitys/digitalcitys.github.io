@@ -1,3 +1,5 @@
+// Functions to build core fundamentals on each page (head, nav, etc.)
+
 function buildHead() {
     document.head.insertAdjacentHTML('beforeend', 
         `
@@ -29,6 +31,8 @@ function buildStartOfSite()
     `
     document.body.appendChild(section);
 }
+
+// For Portfolio page
 
 function addToPersonalProjects(title, description) {
     let project = document.createElement('div');
@@ -77,6 +81,8 @@ function addToSchoolProjects(title, description) {
     project.innerHTML = `<h4>${title}</h4><p>${description}</p>`;
     document.getElementById('schoolProjects').appendChild(project);
 }
+
+// For Skills page
 
 function addSkill(name, imgPath)
 {
