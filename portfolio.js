@@ -2,7 +2,6 @@ function buildHead() {
     document.head.insertAdjacentHTML('beforeend', 
         `
         <title>Giulia Spier | Software Engineer</title>
-        <link rel="stylesheet" href="styles.css">
         `
     );
 }
