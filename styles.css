@@ -145,6 +145,26 @@ nav>ul>li>a>button:hover
     justify-content: center;
 }
 
+/* Images */
+
+#blenderlogohomepage
+{
+    width: 300px;
+    height: auto;
+    object-fit: contain;
+    float: left;
+    margin-right: 1em;
+}
+
+#globalcareerlogohomepage
+{
+    width: 300px;
+    height: auto;
+    object-fit: contain;
+    float: left;
+    margin-right: 1em;
+}
+
 /* Animations */
 
 @keyframes gradient {
@@ -257,5 +277,29 @@ nav>ul>li>a>button:hover
     {
         margin-top: 0.5em;
         margin-bottom: 0.5em;
+    }
+
+    .bodyContentsButton
+    {
+        min-width: 80%;
+    }
+
+    #blenderlogohomepage
+    {
+        float: none;
+        object-fit:initial;
+        margin-right: 0;
+    }
+
+    #globalcareerlogohomepage
+    {
+        float: none;
+        object-fit:initial;
+        margin-right: 0;
+    }
+
+    .flex
+    {
+        display: inline;
     }
 }
