@@ -279,6 +279,20 @@ nav>ul>li>a>button:hover
         margin-bottom: 0.5em;
     }
 
+    /* Skills */
+
+    #programmingLanguages
+    {
+        display: inline;
+    }
+
+    #otherSkills
+    {
+        display: inline;
+    }
+
+    /* Misc */
+
     .bodyContentsButton
     {
         min-width: 80%;
@@ -301,5 +315,15 @@ nav>ul>li>a>button:hover
     .flex
     {
         display: inline;
+    }
+
+    video
+    {
+        max-width: 100%;
+    }
+
+    img
+    {
+        max-width: 100%;
     }
 }
