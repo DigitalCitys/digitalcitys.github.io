@@ -4,6 +4,7 @@ function buildHead() {
     document.head.insertAdjacentHTML('beforeend', 
         `
         <title>Giulia Spier | Software Engineer</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         `
     );
 }
@@ -14,22 +15,26 @@ function buildStartOfSite()
     section.innerHTML =
     `
         <h1>👩‍💻 Giulia Spier | Software Engineer 👩‍💻</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html"><button>🪪 About</button></a></li>
-                <li><a href="skills.html"><button>🌟 Skills</button></a></li>
-                <li><a href="portfolio.html"><button>📂 Portfolio</button></a></li>
-                <li><a href="blender.html"><button><img src="images/blender.webp" alt="blender" style="width: 24px; height: auto;"> Blender</button></a></li>
-            </ul>
-        </nav>
-        <nav>
-            <ul>
-                <li class="socialLi"><a href="https://www.linkedin.com/in/giuliaspier2003/"><button style="font-size: 1.25em; margin-top: 0.5em;"><img src="images/linkedin.webp" alt="linkedin" style="width: 18px; height: auto;">LinkedIn</button></a></li>
-                <li class="socialLi"><a href="https://github.com/DigitalCitys"><button style="font-size: 1.25em; margin-top: 0.5em;"><img src="images/github.svg" alt="github" style="width: 18px; height: auto;">GitHub</button></a></li>
-            </ul>
-        </nav>
+        <button id="hamburger" onclick=toggleNavMobile()><img src="images/hamburgerblack.png" alt="hamburger" style="width: 24px; height: auto;"> </button>
+        <div id=navBars>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><button>🪪 About</button></a></li>
+                    <li><a href="skills.html"><button>🌟 Skills</button></a></li>
+                    <li><a href="portfolio.html"><button>📂 Portfolio</button></a></li>
+                    <li><a href="blender.html"><button><img src="images/blender.webp" alt="blender" style="width: 24px; height: auto;"> Blender</button></a></li>
+                </ul>
+            </nav>
+            <nav>
+                <ul>
+                    <li class="socialLi"><a href="https://www.linkedin.com/in/giuliaspier2003/"><button style="font-size: 1.25em; margin-top: 0.5em;"><img src="images/linkedin.webp" alt="linkedin" style="width: 18px; height: auto;">LinkedIn</button></a></li>
+                    <li class="socialLi"><a href="https://github.com/DigitalCitys"><button style="font-size: 1.25em; margin-top: 0.5em;"><img src="images/github.svg" alt="github" style="width: 18px; height: auto;">GitHub</button></a></li>
+                </ul>
+            </nav>
+        </div>
     `
     document.body.appendChild(section);
+    // hideNavOnMobile();
 }
 
 // For Portfolio page
@@ -93,4 +98,19 @@ function addSkill(name, imgPath)
         ${name}
     `
     document.getElementById('programmingLanguages').appendChild(skill);
+}
+
+function hideNavOnMobile()
+{
+    let navBars = document.getElementById('navBars');
+
+    if(window.innerWidth <= 600)
+    {
+        navBars.style.display = 'none';
+    }
+}
+
+function toggleNavMobile()
+{
+    document.getElementById('navBars').classList.toggle('is-open'); // Toggles a class that defines when the nav bar is supposed to be open.
 }

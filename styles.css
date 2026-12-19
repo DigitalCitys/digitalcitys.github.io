@@ -24,6 +24,17 @@ h1
 
 /* Nav */
 
+#hamburger
+{
+    display: none; /* Hidden on desktop view */
+    float: right;
+}
+
+#navBars
+{
+    display: inline;
+}
+
 nav>ul
 {
     display:flex;
@@ -206,5 +217,45 @@ nav>ul>li>a>button:hover
     to {
         opacity: 0;
         transform:scale(102%);
+    }
+}
+
+/* Mobile view */
+
+@media (max-width: 600px)
+{
+    #hamburger
+    {
+        display: inline; /* Shown on mobile view */
+    }
+
+    #navBars
+    {
+        display: none; /* Hidden on mobile view by default */
+    }
+
+    #navBars.is-open /* A class it changes to when the hamburger is clicked with the intention of opening the nav bar. */
+    {
+        display: inline;
+    }
+
+    nav>ul
+    {
+        display:inline;
+        justify-content: center;
+        margin-right: 1em;
+    }
+
+    nav>ul>li
+    {
+        list-style: none;
+        margin-left: 0em;
+        margin-right: 2em;
+    }
+
+    nav>ul>li>a>button
+    {
+        margin-top: 0.5em;
+        margin-bottom: 0.5em;
     }
 }
