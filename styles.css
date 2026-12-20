@@ -249,6 +249,8 @@ nav>ul>li>a>button:hover
 
 @media (max-width: 600px)
 {
+    /* Nav */
+
     #hamburger
     {
         display: inline; /* Shown on mobile view */
@@ -271,11 +273,6 @@ nav>ul>li>a>button:hover
         margin-right: 1em;
     }
 
-    #bodyContents>ul
-    {
-        margin-right: 1em;
-    }
-
     nav>ul>li
     {
         list-style: none;
@@ -287,6 +284,25 @@ nav>ul>li>a>button:hover
     {
         margin-top: 0.5em;
         margin-bottom: 0.5em;
+    }
+
+    /* Core */
+
+    #bodyContents
+    {
+        border-radius: 2em;
+        margin: 0;
+        /* padding: 2%; */
+    }
+
+    #bodyContents>ul
+    {
+        margin-right: 1em;
+    }
+
+    .bodyContentsButton
+    {
+        min-width: 100%;
     }
 
     /* Skills */
@@ -301,19 +317,19 @@ nav>ul>li>a>button:hover
         display: inline;
     }
 
+    /* Displays: Flex */
+
+    .flex
+    {
+        display: inline;
+    }
+
+    .flex>p
+    {
+        margin-left: 0;
+    }
+
     /* Misc */
-
-    .bodyContentsButton
-    {
-        min-width: 100%;
-    }
-
-    #bodyContents
-    {
-        border-radius: 2em;
-        margin: 0;
-        /* padding: 2%; */
-    }
 
     #blenderlogohomepage
     {
@@ -327,16 +343,6 @@ nav>ul>li>a>button:hover
         float: none;
         object-fit:initial;
         margin-right: 0;
-    }
-
-    .flex
-    {
-        display: inline;
-    }
-
-    .flex>p
-    {
-        margin-left: 0;
     }
 
     a
