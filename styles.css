@@ -266,11 +266,16 @@ nav>ul>li>a>button:hover
         margin-right: 1em;
     }
 
+    #bodyContents>ul
+    {
+        margin-right: 1em;
+    }
+
     nav>ul>li
     {
         list-style: none;
         margin-left: 0em;
-        margin-right: 2em;
+        margin-right: 0em;
     }
 
     nav>ul>li>a>button
@@ -295,7 +300,14 @@ nav>ul>li>a>button:hover
 
     .bodyContentsButton
     {
-        min-width: 80%;
+        min-width: 100%;
+    }
+
+    #bodyContents
+    {
+        border-radius: 2em;
+        margin: 0;
+        /* padding: 2%; */
     }
 
     #blenderlogohomepage
@@ -315,6 +327,19 @@ nav>ul>li>a>button:hover
     .flex
     {
         display: inline;
+    }
+
+    .flex>p
+    {
+        margin-left: 0;
+    }
+
+    a
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
     }
 
     video

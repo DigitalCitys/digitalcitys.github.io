@@ -16,6 +16,7 @@ function buildStartOfSite()
     `
         <h1>👩‍💻 Giulia Spier | Software Engineer 👩‍💻</h1>
         <button id="hamburger" onclick=toggleNavMobile()><img src="images/hamburgerblack.png" alt="hamburger" style="width: 24px; height: auto;"> </button>
+        <br>
         <div id=navBars>
             <nav>
                 <ul>
